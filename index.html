@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Audio Visualizer</title>
+    <link rel="stylesheet" href="https://chardynamics.gitlab.io/lib/98css/dist/style.css"></link>
+    <script src="script.js"></script>
+</head>
+<style>
+    #content-body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+    }
+    #content-body-2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+    }
+    .status-field-border {
+        background: silver;
+        box-shadow: inset -1px -1px #dfdfdf,inset 1px 1px grey;
+    }
+    h2, h3 {
+        font-size: 3em;
+        margin-block-start: 0px;
+        margin-block-end: 0px;
+        margin-inline-start: 0px;
+        margin-inline-end: 0px;
+        font-weight: bold;
+    }
+</style>
+
+<body style="background: silver">
+    <div class="window-body" style="display: flex; justify-content: center">
+        <div class="window-body">
+            <div class="game-windows">
+                <div style="order: 0" class="inline-block-window">
+                    <div class="window">
+                        <div class="title-bar">
+                            <div class="img-and-title-text" style="display: flex">
+                                <img class="program-img" src="https://chardynamics.gitlab.io/assets/images/logos/productions.svg" style="height: 12px; background-color: white; margin-right: 5px" alt="logo">
+                                <div class="title-bar-text">
+                                    p5.visualizer
+                                </div>
+                            </div>
+                            <div class="title-bar-controls">
+                                <button aria-label="Minimize"></button>
+                                <button aria-label="Maximize"></button>
+                                <button aria-label="Close"></button>
+                            </div>
+                        </div>
+                        <div class="window-body">
+                            <div class="flexbox" id="content-body">
+                                <div class="window-body">
+                                    <div class="status-field-border" style="padding: 3px">
+                                        <canvas id="canvas" width="500" height="300"></canvas>
+                                    </div>
+                                    <div id="content-body-2" style="margin-top: 10px">
+                                        <input type="file" id="file" accept="audio/*">
+                                        <audio id="audio" controls></audio>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="display: flex; align-items: center">
+            <div class="inline-block-window">
+                <div class="window">
+                    <div class="title-bar">
+                        <div class="img-and-title-text" style="display: flex">
+                            <img class="program-img" src="https://chardynamics.gitlab.io/assets/images/logos/productions.svg" style="height: 12px; background-color: white; margin-right: 5px" alt="logo">
+                            <div class="title-bar-text">
+                                Description
+                            </div>
+                        </div>
+                        <div class="title-bar-controls">
+                            <button aria-label="Minimize"></button>
+                            <button aria-label="Maximize"></button>
+                            <button aria-label="Close"></button>
+                        </div>
+                    </div>
+                    <div class="window-body">
+                        <div id="title">
+                            <div id="description">
+                <h1>p5.visualizer</h1>
+                <h2>Description</h2>
+                <p id="script-description">This doesn't actually use p5.js but this is a audio visualizer of any audio file, made for Hack Club's Advent Calendar project day 8.</p>
+                <h3>Attribution</h3>
+                <p id="attribution">This project is avaliable under the <a href="https://gitlab.com/chardynamics/chardynamics.gitlab.io/-/blob/main/LICENSE.txt">MIT license</a>.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
